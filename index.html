@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Expense Analytics Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>💰 Daily Expense Analytics Dashboard</h1>
+
+<div class="form">
+
+<input type="text" id="expenseName" placeholder="Expense Name">
+
+<select id="category">
+<option value="">Select Category</option>
+<option>Food</option>
+<option>Travel</option>
+<option>Shopping</option>
+<option>Bills</option>
+<option>Entertainment</option>
+<option>Others</option>
+</select>
+
+<input type="number" id="amount" placeholder="Amount">
+
+<input type="date" id="date">
+
+<button onclick="addExpense()">Add Expense</button>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h2 id="totalExpense">₹0</h2>
+<p>Total Expense</p>
+</div>
+
+<div class="card">
+<h2 id="transactions">0</h2>
+<p>Total Transactions</p>
+</div>
+
+<div class="card">
+<h2 id="highestExpense">₹0</h2>
+<p>Highest Expense</p>
+</div>
+
+</div>
+
+<input type="text" id="search" placeholder="Search Expense..." onkeyup="displayExpenses()">
+
+<table>
+
+<thead>
+
+<tr>
+<th>Name</th>
+<th>Category</th>
+<th>Amount</th>
+<th>Date</th>
+<th>Delete</th>
+</tr>
+
+</thead>
+
+<tbody id="expenseTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
